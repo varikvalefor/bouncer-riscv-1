@@ -54,13 +54,7 @@ denpa_l:
 	j	lupe
 
 max:
-	addi	sp,	sp,	-4
-	sw	x1,	(sp)
-	
 	blt	a0,	a1,	max_m
-	
-	lw	x1,	(sp)
-	addi	sp,	sp,	4
 	ret
 max_m:
 	mv	a0,	a1
